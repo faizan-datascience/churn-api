@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+modele/
+rapport-tests.xml
+.ruff_cache/
+.ruff_cache/
